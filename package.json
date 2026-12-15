@@ -1,7 +1,7 @@
 {
   "name": "@iconscout/react-unicons-thinline",
-  "version": "0.2.0",
-  "description": "1100+ vector thinline icons as easy to use React Components",
+  "version": "0.3.0",
+  "description": "210+ Unicons Thin Line icons by IconScout as React components",
   "main": "./lib/cjs/index.js",
   "module": "./index.js",
   "sideEffects": false,
@@ -17,27 +17,29 @@
     "url": "git+https://github.com/Iconscout/react-unicons-thinline.git"
   },
   "peerDependencies": {
-    "react": ">=15.0.0 <17.0.0"
+    "react": ">=15.0.0 <20.0.0"
   },
   "dependencies": {
-    "react": ">=15.0.0 <17.0.0"
+    "react": ">=15.0.0 <20.0.0"
   },
   "keywords": [
     "unicons",
-    "react-unicons-thinline",
-    "icons",
     "iconscout",
-    "vector",
-    "icons"
+    "icons",
+    "svg-icons",
+    "thin-line",
+    "react",
+    "react-icons",
+    "react-unicons-thinline"
   ],
   "author": "Iconscout",
   "license": "Apache-2.0",
   "bugs": {
     "url": "https://github.com/Iconscout/react-unicons-thinline/issues"
   },
-  "homepage": "https://iconscout.com/unicons",
+  "homepage": "https://iconscout.com/unicons/thin-line-icons",
   "devDependencies": {
-    "@iconscout/unicons": "^4.0.0",
+    "@iconscout/unicons": "^4.3.0",
     "cheerio": "^1.0.0",
     "fs-plus": "^3.1.1",
     "uppercamelcase": "^3.0.0",
