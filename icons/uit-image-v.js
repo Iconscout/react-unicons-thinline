@@ -1,8 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-const UitImageV = (props) => {
-  const { color, size, ...otherProps } = props
+const UitImageV = ({ color = 'currentColor', size = '24', ...otherProps }) => {
   return React.createElement('svg', {
     xmlns: 'http://www.w3.org/2000/svg',
     width: size,
@@ -18,11 +17,6 @@ const UitImageV = (props) => {
 UitImageV.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-};
-
-UitImageV.defaultProps = {
-  color: 'currentColor',
-  size: '24',
 };
 
 export default UitImageV;
