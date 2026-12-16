@@ -1,8 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-const UitHtml3Alt = (props) => {
-  const { color, size, ...otherProps } = props
+const UitHtml3Alt = ({ color = 'currentColor', size = '24', ...otherProps }) => {
   return React.createElement('svg', {
     xmlns: 'http://www.w3.org/2000/svg',
     width: size,
@@ -18,11 +17,6 @@ const UitHtml3Alt = (props) => {
 UitHtml3Alt.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-};
-
-UitHtml3Alt.defaultProps = {
-  color: 'currentColor',
-  size: '24',
 };
 
 export default UitHtml3Alt;

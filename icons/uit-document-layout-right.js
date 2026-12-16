@@ -1,8 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 
-const UitDocumentLayoutRight = (props) => {
-  const { color, size, ...otherProps } = props
+const UitDocumentLayoutRight = ({ color = 'currentColor', size = '24', ...otherProps }) => {
   return React.createElement('svg', {
     xmlns: 'http://www.w3.org/2000/svg',
     width: size,
@@ -18,11 +17,6 @@ const UitDocumentLayoutRight = (props) => {
 UitDocumentLayoutRight.propTypes = {
   color: PropTypes.string,
   size: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-};
-
-UitDocumentLayoutRight.defaultProps = {
-  color: 'currentColor',
-  size: '24',
 };
 
 export default UitDocumentLayoutRight;
