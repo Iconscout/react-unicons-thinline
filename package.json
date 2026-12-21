@@ -1,6 +1,6 @@
 {
   "name": "@iconscout/react-unicons-thinline",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "210+ Unicons Thin Line icons by IconScout as React components",
   "main": "./lib/cjs/index.js",
   "module": "./index.js",
@@ -41,7 +41,7 @@
   },
   "homepage": "https://iconscout.com/unicons/thin-line-icons",
   "devDependencies": {
-    "@iconscout/unicons": "^4.3.1",
+    "@iconscout/unicons": "^4.4.0",
     "cheerio": "^1.0.0",
     "fs-plus": "^3.1.1",
     "uppercamelcase": "^3.0.0",
